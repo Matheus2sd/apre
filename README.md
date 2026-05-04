@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# simple — Landing Page Institucional
 
-## Getting Started
+Landing page pública e institucional da marca **simple**.
 
-First, run the development server:
+O objetivo desta página é apresentar a marca simple como uma empresa de tecnologia voltada para clareza, organização e crescimento empresarial.
+
+> Importante: nesta etapa, a landing deve usar apenas a marca **simple**.  
+> Não usar **Core**, **ERP**, dashboard, login, backend ou páginas internas.
+
+---
+
+## Objetivo do projeto
+
+Criar uma landing page moderna, premium e imersiva para apresentar a marca simple.
+
+A experiência deve comunicar:
+
+- clareza;
+- simplicidade;
+- tecnologia;
+- organização;
+- confiança;
+- crescimento;
+- transformação de complexidade em clareza.
+
+---
+
+## Escopo atual
+
+Esta etapa contempla apenas:
+
+- landing page pública;
+- apresentação institucional da marca;
+- hero section;
+- seções de problema, visão, benefícios e diferenciais;
+- experiência 3D/WebGL;
+- scrollytelling;
+- scroll-driven animation;
+- CTA final;
+- responsividade.
+
+---
+
+## Fora do escopo
+
+Não criar nesta etapa:
+
+- dashboard;
+- login;
+- área do cliente;
+- backend;
+- banco de dados;
+- autenticação;
+- CRUD;
+- páginas internas;
+- módulos de ERP;
+- uso do nome Core como produto principal da landing.
+
+---
+
+## Stack utilizada
+
+Projeto desenvolvido com:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Motion / Framer Motion
+- Three.js
+- React Three Fiber
+- Drei
+- Lenis
+- Lucide React
+- clsx
+
+---
+
+## Como rodar o projeto
+
+Instale as dependências:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+npm install
